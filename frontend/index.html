@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <!-- Meta / Basics -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gustavsburg Cem Evi</title>
+
+  <!-- CSS: strikt getrennt -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- =========================
+       HEADER / NAV
+  ========================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <!-- Logo / Titel -->
+      <a class="brand" href="#top" aria-label="Zur Startseite">
+        <span class="brand-mark" aria-hidden="true">☾</span>
+        <span class="brand-text">Gustavsburg Cem Evi</span>
+      </a>
+
+      <!-- Mobile Menü Button -->
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+        Menü
+      </button>
+
+      <!-- Navigation -->
+      <nav class="site-nav" id="siteNav">
+        <a href="#about">Über uns</a>
+        <a href="#events">Veranstaltungen</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#donate">Spenden</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================
+       HERO / WILLKOMMEN
+  ========================== -->
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Herzlich willkommen</h1>
+          <p class="lead">
+            Ein Ort für Glauben, Kultur, Bildung und Gemeinschaft.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#events">Zu den Veranstaltungen</a>
+            <a class="btn ghost" href="#contact">Kontakt aufnehmen</a>
+          </div>
+        </div>
+
+        <!-- Quote-Kachel wie „Hikmetli Sözler“ -->
+        <aside class="quote-card" aria-label="Hikmetli Sözler">
+          <h2 class="quote-title">Hikmetli Sözler</h2>
+
+          <!-- Der Text wird per JS rotiert -->
+          <p class="quote-text" id="quoteText">
+            „Was du suchst, findest du in dir selbst.“
+          </p>
+
+          <button class="btn small" id="newQuoteBtn" type="button">
+            Neues Wort zeigen
+          </button>
+
+          <p class="quote-meta" id="quoteMeta" aria-live="polite"></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================
+         ÜBER UNS
+    ========================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head">
+          <h2>Über uns</h2>
+          <p>
+            Hier kommt euer kurzer Infotext: Geschichte, Werte, Angebote, Ziel der Gemeinde.
+          </p>
+        </header>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>Unsere Gemeinde</h3>
+            <p>
+              Beschreibe in 3–5 Sätzen, wofür ihr steht (Glaube, Kultur, Zusammenhalt).
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Unsere Arbeit</h3>
+            <ul class="list">
+              <li>Gottesdienste / Cem</li>
+              <li>Bildung & Jugend</li>
+              <li>Kultur & Veranstaltungen</li>
+              <li>Soziales & Beratung</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         VERANSTALTUNGEN (Demo)
+         -> Die Liste kann später aus einer API / CMS kommen.
+    ========================== -->
+    <section class="section alt" id="events">
+      <div class="container">
+        <header class="section-head">
+          <h2>Veranstaltungen</h2>
+          <p>Aktuelles & Termine — hier als Beispiel (leicht ersetzbar).</p>
+        </header>
+
+        <div class="grid three" id="eventsGrid">
+          <!-- JS kann hier optional dynamisch Karten reinrendern -->
+          <article class="card">
+            <h3>Cem / Sohbet</h3>
+            <p class="muted">Jeden Freitag • 19:00</p>
+            <p>Gemeinsames Gebet, Gespräch und Austausch.</p>
+          </article>
+
+          <article class="card">
+            <h3>Kulturabend</h3>
+            <p class="muted">Termin folgt</p>
+            <p>Musik, Literatur, Begegnung — offen für alle.</p>
+          </article>
+
+          <article class="card">
+            <h3>Jugend & Bildung</h3>
+            <p class="muted">Monatlich</p>
+            <p>Workshops, Lernangebote und Aktivitäten.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         GALERIE (Platzhalter)
+         -> Später echte Bilder einsetzen.
+    ========================== -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <header class="section-head">
+          <h2>Galerie</h2>
+          <p>Ein paar Eindrücke — hier mit Platzhalter-Kacheln.</p>
+        </header>
+
+        <div class="gallery-grid">
+          <!-- Platzhalter: Du kannst später <img> nutzen -->
+          <div class="gallery-item" role="img" aria-label="Galerie Bild 1"></div>
+          <div class="gallery-item" role="img" aria-label="Galerie Bild 2"></div>
+          <div class="gallery-item" role="img" aria-label="Galerie Bild 3"></div>
+          <div class="gallery-item" role="img" aria-label="Galerie Bild 4"></div>
+          <div class="gallery-item" role="img" aria-label="Galerie Bild 5"></div>
+          <div class="gallery-item" role="img" aria-label="Galerie Bild 6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SPENDEN / CTA
+    ========================== -->
+    <section class="section cta" id="donate">
+      <div class="container cta-inner">
+        <div>
+          <h2>Spenden & Unterstützen</h2>
+          <p>
+            Wenn du die Arbeit der Gemeinde unterstützen möchtest, kannst du hier Infos zur Spende platzieren
+            (IBAN, PayPal, Projekt „Neues Cem Evi“, etc.).
+          </p>
+        </div>
+        <a class="btn primary" href="#contact">Spendeninfo anfragen</a>
+      </div>
+    </section>
+
+    <!-- =========================
+         KONTAKT
+    ========================== -->
+    <section class="section alt" id="contact">
+      <div class="container">
+        <header class="section-head">
+          <h2>Kontakt</h2>
+          <p>Schreib uns — oder komm vorbei.</p>
+        </header>
+
+        <div class="grid two">
+          <!-- Kontaktinfos -->
+          <div class="card">
+            <h3>Adresse</h3>
+            <p>
+              Lange Streng 12<br />
+              65462 Ginsheim-Gustavsburg
+            </p>
+
+            <h3>Kontakt</h3>
+            <p>
+              <a href="mailto:info@alevi-gg.de">info@alevi-gg.de</a><br />
+              <a href="tel:+49613454197">+49 (0) 6134 54197</a>
+            </p>
+
+            <p class="muted">
+              (Daten bitte anpassen, falls ihr für „Cem Evi Gustavsburg“ andere Kontaktdaten nutzt.)
+            </p>
+          </div>
+
+          <!-- Formular (ohne Backend) -->
+          <form class="card form" id="contactForm">
+            <h3>Nachricht senden</h3>
+
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Dein Name" required />
+            </label>
+
+            <label>
+              E-Mail
+              <input type="email" name="email" placeholder="deinname@mail.de" required />
+            </label>
+
+            <label>
+              Nachricht
+              <textarea name="message" rows="5" placeholder="Wie können wir helfen?" required></textarea>
+            </label>
+
+            <button class="btn primary" type="submit">Absenden</button>
+            <p class="muted" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- Karte (einfach als iFrame; Link später feinjustieren) -->
+        <div class="map-wrap" aria-label="Karte">
+          <iframe
+            title="Karte Gustavsburg Cem Evi"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Lange%20Streng%2012%2065462%20Ginsheim-Gustavsburg&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Gustavsburg Cem Evi</p>
+      <a href="#top">Nach oben ↑</a>
+    </div>
+  </footer>
+
+  <!-- JS: strikt getrennt (am Ende für Performance) -->
+  <script src="js/main.js"></script>
+</body>
+</html>
